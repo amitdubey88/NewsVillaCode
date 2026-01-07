@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/newsvilla-dep/static/css/main.fc6ce60c.css",
+    "main.js": "/newsvilla-dep/static/js/main.5164809f.js",
+    "static/js/787.66a4299e.chunk.js": "/newsvilla-dep/static/js/787.66a4299e.chunk.js",
+    "static/media/logo.gif": "/newsvilla-dep/static/media/logo.568cba1880f356dfe9bb.gif",
+    "index.html": "/newsvilla-dep/index.html",
+    "static/media/logo.svg": "/newsvilla-dep/static/media/logo.e377ce586e04935e1a9dba2f011db4cc.svg",
+    "main.fc6ce60c.css.map": "/newsvilla-dep/static/css/main.fc6ce60c.css.map",
+    "main.5164809f.js.map": "/newsvilla-dep/static/js/main.5164809f.js.map",
+    "787.66a4299e.chunk.js.map": "/newsvilla-dep/static/js/787.66a4299e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fc6ce60c.css",
+    "static/js/main.5164809f.js"
+  ]
+}
